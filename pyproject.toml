@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mpc-sat"
+version = "0.1.0"
+description = "A physical SAT solver to empirically prove the Metastable Propositional Calculus capacity bound."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.2",
+    "scipy>=1.17.0"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
